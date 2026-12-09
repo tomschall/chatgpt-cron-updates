@@ -1,5 +1,5 @@
 # Krypto-Analyse & Prognose Report
-**Stand: 2026-12-08 05:57:26 UTC**
+**Stand: 2026-12-09 05:57:36 UTC**
 
 ## Executive Summary
 
@@ -9,43 +9,43 @@ Dieser Report analysiert die 20 größten Kryptowährungen nach Marktkapitalisie
 
 |   Rank | Symbol     | Name          | Preis      | Market Cap       | Wahrscheinlichkeit ↑   | Wahrscheinlichkeit ↓   | Seitwärts   | Erwartete Änderung   | Empfehlung   | Vertrauen   |
 |--------|------------|---------------|------------|------------------|------------------------|------------------------|-------------|----------------------|--------------|-------------|
-|      1 | btc        | Bitcoin       | $47,581.00 | $957,450,267,524 | 26.7%                  | 53.3%                  | 20.0%       | -9.0%                | WEAK SELL    | 98.6%       |
-|      2 | eth        | Ethereum      | $1,450.95  | $177,429,074,338 | 26.7%                  | 53.3%                  | 20.0%       | -8.0%                | WEAK SELL    | 89.2%       |
-|      3 | usdt       | Tether        | $1.00      | $171,786,251,003 | 43.3%                  | 36.7%                  | 20.0%       | +0.0%                | WEAK BUY     | 99.9%       |
-|      4 | usdc       | USDC          | $1.00      | $69,326,390,588  | 43.3%                  | 36.7%                  | 20.0%       | +0.0%                | WEAK BUY     | 99.9%       |
-|      5 | bnb        | BNB           | $453.19    | $59,599,095,702  | 26.7%                  | 53.3%                  | 20.0%       | -8.7%                | WEAK SELL    | 92.1%       |
-|      6 | xrp        | XRP           | $0.80      | $50,611,132,764  | 26.7%                  | 53.3%                  | 20.0%       | -6.9%                | WEAK SELL    | 90.0%       |
-|      7 | sol        | Solana        | $60.01     | $35,636,879,392  | 28.1%                  | 53.1%                  | 18.7%       | -8.3%                | WEAK SELL    | 89.3%       |
-|      8 | figr_heloc | Figure Heloc  | $1.02      | $28,294,263,863  | 35.7%                  | 42.9%                  | 21.4%       | -1.0%                | WEAK SELL    | 99.0%       |
-|      9 | trx        | TRON          | $0.27      | $25,321,100,300  | 26.7%                  | 53.3%                  | 20.0%       | -3.6%                | WEAK SELL    | 97.7%       |
-|     10 | hype       | Hyperliquid   | $59.65     | $14,171,306,530  | 26.7%                  | 53.3%                  | 20.0%       | -6.6%                | WEAK SELL    | 80.0%       |
-|     11 | zec        | Zcash         | $776.17    | $13,259,857,277  | 26.7%                  | 53.3%                  | 20.0%       | -7.5%                | WEAK SELL    | 94.3%       |
-|     12 | leo        | LEO Token     | $9.17      | $8,431,882,385   | 35.7%                  | 42.9%                  | 21.4%       | -0.1%                | WEAK SELL    | 89.9%       |
-|     13 | doge       | Dogecoin      | $0.05      | $7,660,045,948   | 26.7%                  | 53.3%                  | 20.0%       | -8.0%                | WEAK SELL    | 91.6%       |
-|     14 | usds       | USDS          | $1.00      | $7,226,183,662   | 35.7%                  | 42.9%                  | 21.4%       | -0.0%                | WEAK SELL    | 99.9%       |
-|     15 | xmr        | Monero        | $332.52    | $6,265,028,032   | 21.9%                  | 43.8%                  | 34.2%       | -7.0%                | WEAK SELL    | 48.5%       |
-|     16 | wbt        | WhiteBIT Coin | $49.47     | $5,865,483,153   | 26.7%                  | 53.3%                  | 20.0%       | -8.0%                | WEAK SELL    | 96.9%       |
-|     17 | link       | Chainlink     | $7.45      | $5,714,211,374   | 26.7%                  | 53.3%                  | 20.0%       | -8.3%                | WEAK SELL    | 87.8%       |
-|     18 | ada        | Cardano       | $0.13      | $4,877,144,465   | 26.7%                  | 53.3%                  | 20.0%       | -6.5%                | WEAK SELL    | 99.2%       |
-|     19 | usde       | Ethena USDe   | $1.00      | $4,580,063,501   | 42.9%                  | 35.7%                  | 21.4%       | +0.0%                | WEAK BUY     | 100.0%      |
-|     20 | xlm        | Stellar       | $0.12      | $4,358,882,485   | 26.7%                  | 53.3%                  | 20.0%       | -2.9%                | WEAK SELL    | 87.6%       |
+|      1 | btc        | Bitcoin       | $47,502.00 | $955,876,043,534 | 26.7%                  | 53.3%                  | 20.0%       | -8.6%                | WEAK SELL    | 99.0%       |
+|      2 | eth        | Ethereum      | $1,418.03  | $173,404,830,671 | 26.7%                  | 53.3%                  | 20.0%       | -7.7%                | WEAK SELL    | 88.5%       |
+|      3 | usdt       | Tether        | $1.00      | $171,799,444,619 | 43.3%                  | 36.7%                  | 20.0%       | +0.0%                | WEAK BUY     | 100.0%      |
+|      4 | usdc       | USDC          | $1.00      | $69,369,909,280  | 43.3%                  | 36.7%                  | 20.0%       | +0.0%                | WEAK BUY     | 99.9%       |
+|      5 | bnb        | BNB           | $445.67    | $58,608,493,131  | 26.7%                  | 53.3%                  | 20.0%       | -8.8%                | WEAK SELL    | 91.5%       |
+|      6 | xrp        | XRP           | $0.79      | $50,068,346,686  | 26.7%                  | 53.3%                  | 20.0%       | -7.1%                | WEAK SELL    | 93.0%       |
+|      7 | sol        | Solana        | $59.44     | $35,295,950,436  | 26.7%                  | 53.3%                  | 20.0%       | -7.6%                | WEAK SELL    | 95.3%       |
+|      8 | figr_heloc | Figure Heloc  | $1.06      | $29,428,059,867  | 42.9%                  | 35.7%                  | 21.4%       | +0.8%                | WEAK BUY     | 80.6%       |
+|      9 | trx        | TRON          | $0.27      | $25,507,055,272  | 26.7%                  | 53.3%                  | 20.0%       | -3.3%                | WEAK SELL    | 96.3%       |
+|     10 | hype       | Hyperliquid   | $59.04     | $14,028,301,100  | 26.7%                  | 53.3%                  | 20.0%       | -5.0%                | WEAK SELL    | 95.1%       |
+|     11 | zec        | Zcash         | $750.94    | $12,830,762,808  | 26.7%                  | 53.3%                  | 20.0%       | -7.4%                | WEAK SELL    | 83.7%       |
+|     12 | leo        | LEO Token     | $9.10      | $8,373,955,924   | 35.7%                  | 42.9%                  | 21.4%       | -0.8%                | WEAK SELL    | 96.6%       |
+|     13 | doge       | Dogecoin      | $0.05      | $7,565,795,396   | 26.7%                  | 53.3%                  | 20.0%       | -7.5%                | WEAK SELL    | 93.9%       |
+|     14 | usds       | USDS          | $1.00      | $7,211,394,345   | 35.7%                  | 42.9%                  | 21.4%       | -0.0%                | WEAK SELL    | 100.0%      |
+|     15 | xmr        | Monero        | $347.39    | $6,545,143,829   | 26.7%                  | 53.3%                  | 20.0%       | -7.3%                | WEAK SELL    | 77.5%       |
+|     16 | wbt        | WhiteBIT Coin | $49.10     | $5,821,137,743   | 26.7%                  | 53.3%                  | 20.0%       | -7.8%                | WEAK SELL    | 96.0%       |
+|     17 | link       | Chainlink     | $7.17      | $5,496,464,798   | 26.7%                  | 53.3%                  | 20.0%       | -8.5%                | WEAK SELL    | 81.1%       |
+|     18 | ada        | Cardano       | $0.13      | $4,782,728,746   | 26.7%                  | 53.3%                  | 20.0%       | -6.6%                | WEAK SELL    | 90.5%       |
+|     19 | usde       | Ethena USDe   | $1.00      | $4,571,919,988   | 42.9%                  | 35.7%                  | 21.4%       | +0.0%                | WEAK BUY     | 100.0%      |
+|     20 | xlm        | Stellar       | $0.12      | $4,332,062,950   | 26.7%                  | 53.3%                  | 20.0%       | -2.9%                | WEAK SELL    | 97.5%       |
 
 ## Marktübersicht
 
 ### Stärkste Momentum-Kandidaten
+- **figr_heloc**: +0.8% erwartete Änderung (Vertrauen: 80.6%)
+- **usdt**: +0.0% erwartete Änderung (Vertrauen: 100.0%)
 - **usde**: +0.0% erwartete Änderung (Vertrauen: 100.0%)
-- **usdt**: +0.0% erwartete Änderung (Vertrauen: 99.9%)
 - **usdc**: +0.0% erwartete Änderung (Vertrauen: 99.9%)
-- **usds**: -0.0% erwartete Änderung (Vertrauen: 99.9%)
-- **leo**: -0.1% erwartete Änderung (Vertrauen: 89.9%)
+- **usds**: -0.0% erwartete Änderung (Vertrauen: 100.0%)
 
 
 ### Niedrigste Risiko-Kandidaten
 - **usde**: Risiko-Score 0.00 (Vertrauen: 100.0%)
+- **usdt**: Risiko-Score 0.00 (Vertrauen: 100.0%)
+- **usds**: Risiko-Score 0.00 (Vertrauen: 100.0%)
 - **usdc**: Risiko-Score 0.00 (Vertrauen: 99.9%)
-- **usdt**: Risiko-Score 0.00 (Vertrauen: 99.9%)
-- **usds**: Risiko-Score 0.00 (Vertrauen: 99.9%)
-- **ada**: Risiko-Score 0.01 (Vertrauen: 99.2%)
+- **btc**: Risiko-Score 0.01 (Vertrauen: 99.0%)
 
 
 ### Kaufempfehlungen (Strong Buy/Buy)
@@ -77,7 +77,7 @@ Dieser Report analysiert die 20 größten Kryptowährungen nach Marktkapitalisie
 ⚠️ **Risikowarnung**: Diese Analyse dient nur zu Informationszwecken und stellt keine Finanzberatung dar. Kryptowährungen sind hochvolatil und mit erheblichen Risiken verbunden.
 
 📊 **Datenquelle**: CoinGecko API
-🕒 **Aktualität**: 2026-12-08 05:57:26 UTC
+🕒 **Aktualität**: 2026-12-09 05:57:36 UTC
 🔄 **Empfehlung**: Regelmäßige Überwachung der Marktentwicklung
 
 ---
